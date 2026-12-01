@@ -1,0 +1,15 @@
+Sprite2D
+Marker2D
+NavigationAgent2D
+NavigationRegion2D
+AudioStreamPlayer
+AnimatedSprite2D
+CanvasLayer
+TextureRect
+Control
+CollisionShape2D
+Hitbox
+Hurtbox
+AnimationPlayer
+Area2D
+RayCast2D
